@@ -8,6 +8,7 @@
 ## ตัวอย่างการสร้าง Rule โดยผ่าน gui  
 
   * เราต้องการสร้าง Rule ในการทำ enable interfaces เริ่มต้นจาก กดปุ่ม `ADD RULE `  
+  * กรอกไดเร็จทอรี่ และ ชื่อ Rule ในตัวอย่างนี้ชื่อ enforce-interfaces
  
        * ใน tab `Sensors` ใส่ชื่อ sensor  
           * เลือก Type ของ Sensor ในตัวอย่างนี้เราจะเลือก Open Config  
