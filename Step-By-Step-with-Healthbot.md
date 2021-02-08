@@ -9,15 +9,16 @@
 ### ขั้นตอนการศึกษาและใช้งาน Healthbot  
 
   1.  ติดตั้ง Healthbot ลง Ubuntu Server  
-  2.  เซต Config กับอุปกรณ์ Junos
+  2.  เซ็ต Config กับอุปกรณ์ Junos
   3.  Login เข้าสู่ระบบ Healthbot  
   4.  ในการเริ่มต้นครั้งแรกต้องเพิ่ม License ที่หน้าเมนู `Setting -> License Management -> Add License File  `
   5.  ทำการสร้าง Device ขึ้นมาจากเมนู `Configuration -> Device -> Add Device  `
   6.  สร้าง Device group ขึ้นมาและทำการเลือกอุปกรณ์ junos เข้าใน Device group  
   7.  สร้าง Rule / Upload [rule](https://github.com/ksator/junos_monitoring_with_healthbot/tree/master/rules) เข้าสู่ Healthbot  
       7.1 (optional) สร้าง หรือ อัพโหลด [Function](https://github.com/ksator/junos_monitoring_with_healthbot/tree/master/functions)  เข้าสู่ Healthbot
-  8.  สร้าง Playbook จากเมนู Configuration --> Playbooks --> Add Playbook จากนั้นทำการเลือก Rule ที่จะใช้ใน Playbook นี้หรือ อัพโหลด [Playbook](https://github.com/ksator/junos_monitoring_with_healthbot/tree/master/playbooks) 
+  8.  สร้าง Playbook จากเมนู `Configuration -> Playbooks -> Add Playbook `จากนั้นทำการเลือก Rule ที่จะใช้ใน Playbook นี้หรือ อัพโหลด [Playbook](https://github.com/ksator/junos_monitoring_with_healthbot/tree/master/playbooks) 
   9.  ทำการ Apply Playbook โดยในการ Apply นี้ สามารถเลือกว่าจะทำกับ device / device group ไหน  
-  10. สามารถ monitor อุปกรณ์ต่างๆ ตาม playbook ได้ที่เมนู Monitor -> Health  
+  10. สามารถ monitor อุปกรณ์ต่างๆ ตาม playbook ได้ที่เมนู `Monitor -> Health -> เลือก Device / Device Group`  
+       ถ้าอยากดูข้อมูลล่าสุดให้กด `refresh`
 
 [ศึกษาการใช้ Healthbot เพิ่มเติม](https://www.juniper.net/documentation/en_US/healthbot/topics/concept/healthbot-getting-started.html)
