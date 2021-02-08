@@ -25,5 +25,5 @@
      * Variable values for Group : จะระบุหรือไม่ระบุก็ได้
   4. กด RUN INSTANT  
 
-
+<img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/instant.png?raw=true" height="300">
 ***
