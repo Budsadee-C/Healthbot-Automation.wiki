@@ -11,7 +11,8 @@
   1.  ติดตั้ง Healthbot ลง Ubuntu Server  
   2.  เซ็ต Config กับอุปกรณ์ Junos
   3.  Login เข้าสู่ระบบ Healthbot  
-  4.  ในการเริ่มต้นครั้งแรกต้องเพิ่ม License ที่หน้าเมนู `Setting -> License Management -> Add License File  `
+  4.  ในการเริ่มต้นครั้งแรกต้องเพิ่ม License ที่หน้าเมนู `Setting -> License Management -> Add License File`  
+     * สามารถติดต่อขอ License ได้ทาง [Juniper](https://www.juniper.net/us/en/)
   5.  ทำการสร้าง Device ขึ้นมาจากเมนู `Configuration -> Device -> Add Device  `
   6.  สร้าง Device group ขึ้นมาและทำการเลือกอุปกรณ์ junos เข้าใน Device group  
   7.  สร้าง Rule / Upload [rule](https://github.com/ksator/junos_monitoring_with_healthbot/tree/master/rules) เข้าสู่ Healthbot  
