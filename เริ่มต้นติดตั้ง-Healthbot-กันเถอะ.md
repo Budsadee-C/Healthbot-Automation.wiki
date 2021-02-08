@@ -105,6 +105,10 @@
 
     healthbot status  
 
+### 6. Login เข้าสู่ระบบ  
+
+    https://<server-IP>:8080
+
 
 
 
