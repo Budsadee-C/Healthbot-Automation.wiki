@@ -11,3 +11,4 @@
        Synopsis : playbook to send alert maessage into LINE chat  
        Description : playbook to send alert maessage into LINE chat  
        Rules : เลือก rule ที่เราจะใส่ในตัวอย่างนี้ เราจะใช้ rule ที่ชื่อ `enforce-interfaces-state`  
+  3. กด Save & Deploy
