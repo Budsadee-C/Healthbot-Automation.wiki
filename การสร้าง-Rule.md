@@ -1,7 +1,8 @@
 ## เราสามารถสร้าง Rule ได้สองทาง  
 
   * สร้าง Rule เองโดยผ่าน Healthbot gui  
-  * ดาวโหลดหรือเขียนไฟล์ .rule และอัพโหลด ผ่านปุ่ม `UPLOAD RULE FILES`
+  * ดาวโหลดหรือเขียนไฟล์ .rule และอัพโหลด ผ่านปุ่ม `UPLOAD RULE FILES`  
+  * [ศึกษา rule เพิ่มเติม](https://www.juniper.net/documentation/en_US/healthbot/topics/topic-map/healthbot-rules-n-playbooks-map.html#id-healthbot-rules-basics)
 
 ***
 
