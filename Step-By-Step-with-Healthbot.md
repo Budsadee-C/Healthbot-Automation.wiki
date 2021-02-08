@@ -1,5 +1,20 @@
-### ขั้นตอนการศึกษาและใช้งาน Healthbot
-
   * [เริ่มต้นติดตั้ง Healthbot กันเถอะ](https://github.com/Budsadee-C/Healthbot-Automation/wiki/%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-Healthbot-%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%96%E0%B8%AD%E0%B8%B0)  
 
-  * การเริ่มต้นการใช้งาน
+  * [เมนูใน Healthbot](https://github.com/Budsadee-C/Healthbot-Automation/wiki/%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%B9%E0%B9%83%E0%B8%99-Heathbot)  
+
+  * 
+
+
+***
+### ขั้นตอนการศึกษาและใช้งาน Healthbot  
+
+  1.  ติดตั้ง Healthbot ลง Ubuntu Server  
+  2.  เซต Config กับอุปกรณ์ Junos
+  3.  Login เข้าสู่ระบบ Healthbot  
+  4.  ในการเริ่มต้นครั้งแรกต้องเพิ่ม License ที่หน้าเมนู Setting -> License Management -> Add License File  
+  5.  ทำการสร้าง Device ขึ้นมาจากเมนู Configuration -> Device -> Add Device  
+  6.  สร้าง Device group ขึ้นมาและทำการเลือกอุปกรณ์ junos เข้าใน Device group  
+  7.  สร้าง Rule / Upload rule เข้าสู่ Healthbot  
+  8.  สร้าง Playbook และเลือก Rule ที่จะใช้ใน Playbook นี้  
+  9.  ทำการ Apply Playbook โดยในการ Apply นี้ สามารถเลือกว่าจะทำกับ device / device group ไหน  
+  10. สามารถ monitor อุปกรณ์ต่างๆ ตาม playbook ได้ที่เมนู Monitor -> Health
