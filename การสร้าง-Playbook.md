@@ -1,6 +1,6 @@
 ## เราสามารถสร้าง Playbook ได้ 2 ทาง
   * สร้าง Playbook โดยผ่าน Healthbot Gui  
-  * อัพโหลด Playbook เข้าสู่ Healthbot  
+  * เขียน/อัพโหลด .playbook เข้าสู่ Healthbot  
 
 ***  
 
