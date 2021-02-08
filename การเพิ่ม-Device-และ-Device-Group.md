@@ -1,0 +1,30 @@
+## การเพิ่ม Device  
+
+  * เป็นการเพิ่ม device จากหน้า Healthbot ที่จะเชื่อมเข้ากับอุปกรณ์ Junos ตัวจริงหรือ Virtual device ทำได้ดังนี้
+
+    1. ไปที่เมนู Configuration เลือก Device  
+       * ในหน้า Device เราจะเห็นลิสต์ของ Device ทั้งหมดที่เรามี และเราสามารถทำการ cli ได้กับทุกอุปกรณ์  
+
+    2. เลือก Add device 
+       * เป็นหน้าที่เราจำเป็นต้องกรอกข้อมูลของอุปกรณ์ Junos ไม่ว่าจะเป็น Name, Device Group, Host/IP, Vendor, SNMP, Authentication   
+
+           <img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/add-device.png?raw=true" height="300">
+
+    3. กด Save & Deploy
+
+         
+***
+
+## การเพิ่ม Device Group  
+
+  * ทำได้ดังนี้  
+
+    1. ไปที่เมนู Configuration เลือก Device  
+
+    2. เลือก Add device group  
+       * กรอกข้อมูลของ group และทำการเลือก Devices ที่จะจัดอยุ่ใน group นี้  
+
+    3. กด Save & Deploy  
+
+
+***
