@@ -9,7 +9,7 @@
 
 ### เราสามารถสร้าง Playbook ได้ 2 ทาง
   * สร้าง Playbook โดยผ่าน Healthbot Gui  
-  * เขียน/อัพโหลด .playbook เข้าสู่ Healthbot  
+  * อัพโหลด .playbook เข้าสู่ Healthbot  
 
 ***  
 
