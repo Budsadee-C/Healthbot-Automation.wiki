@@ -1,4 +1,15 @@
-## เราสามารถสร้าง Playbook ได้ 2 ทาง
+## Playbook คืออะไร  
+
+### Playbook ประกอบไปด้วย  
+  * Rule  
+  * Sensor  
+  * Field  
+  * Trigger  
+  * Function 
+
+***
+
+### เราสามารถสร้าง Playbook ได้ 2 ทาง
   * สร้าง Playbook โดยผ่าน Healthbot Gui  
   * เขียน/อัพโหลด .playbook เข้าสู่ Healthbot  
 
@@ -12,6 +23,8 @@
        Description : playbook to send alert maessage into LINE chat  
        Rules : เลือก rule ที่เราจะใส่ในตัวอย่างนี้ เราจะใช้ rule ที่ชื่อ `enforce-interfaces-state`  
   3. กด Save & Deploy  
+
+<img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/add-playbook-with-data.png?raw=true" height="300">
 
 ***
 
