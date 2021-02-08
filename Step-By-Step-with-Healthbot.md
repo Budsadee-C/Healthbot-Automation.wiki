@@ -15,4 +15,6 @@
   7.  สร้าง Rule / Upload rule เข้าสู่ Healthbot  
   8.  สร้าง Playbook และเลือก Rule ที่จะใช้ใน Playbook นี้  
   9.  ทำการ Apply Playbook โดยในการ Apply นี้ สามารถเลือกว่าจะทำกับ device / device group ไหน  
-  10. สามารถ monitor อุปกรณ์ต่างๆ ตาม playbook ได้ที่เมนู Monitor -> Health
+  10. สามารถ monitor อุปกรณ์ต่างๆ ตาม playbook ได้ที่เมนู Monitor -> Health  
+
+[ศึกษาการใช้ Healthbot เพิ่มเติม](https://www.juniper.net/documentation/en_US/healthbot/topics/concept/healthbot-getting-started.html)
