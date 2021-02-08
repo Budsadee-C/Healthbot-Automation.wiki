@@ -62,4 +62,8 @@
 
 <img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/down-down.png?raw=true" height="500">  
 
-  * จากนั้นเรากด Save & Deploy
+  * จากนั้นเรากด Save & Deploy  
+
+
+***
+[กลับสู่หน้าเมนูหลัก](https://github.com/Budsadee-C/Healthbot-Automation/wiki/Step-By-Step-with-Healthbot)
