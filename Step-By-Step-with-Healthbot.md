@@ -14,11 +14,11 @@
 
 ### Healthbot มีการทำงานอย่างไร  
   * เริ่มแรกตัว Healthbot จะ track การทำงานของอุปกรณ์ในเครือข่ายทุกตัว 
-  * ทำการ collect ข้อมูลของอุปกรณ์เครือข่ายเอาไว้ตามเราระบุไว้ใน Rule  
-  * เมื่อการทำงานของอุปกรณ์ในเครือข่ายเกิดความผิดปกติขึ้นมาตรงกับเงื่อนไขที่ได้ระบุเอาไว้  
-  * จะทำการแจ้งเตือนความผิดปกติที่เกิดขึ้น 
+  * ทำการ Collect ข้อมูลของอุปกรณ์เครือข่ายเอาไว้ตามเราระบุไว้ใน Rule  
+  * เมื่อการทำงานของอุปกรณ์ในเครือข่ายเกิดความผิดปกติขึ้นมา จะทำการ Analyze ความผิดปกตินั้น ว่าตรงกับเงื่อนไขอะไรที่ได้ระบุเอาไว้  
+  * จะทำ Notify ความผิดปกติที่เกิดขึ้น
 
-  <img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/down-down.png?raw=true" height="400">
+  <img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/healthbot.png?raw=true" height="400">
 
 ***  
 
