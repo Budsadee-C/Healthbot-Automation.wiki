@@ -10,4 +10,4 @@
        Name : ใส่ชื่อ playbook ในตัวอย่างนี้ชื่อ enable_int_state  
        Synopsis : playbook to send alert maessage into LINE chat  
        Description : playbook to send alert maessage into LINE chat  
-       Rules : เลือก rule ที่เราจะใส่ในตัวอย่างนี้ เราจะใช้ rule ที่ชื่อ `enforce-interfaces`  
+       Rules : เลือก rule ที่เราจะใส่ในตัวอย่างนี้ เราจะใช้ rule ที่ชื่อ `enforce-interfaces-state`  
