@@ -1,12 +1,4 @@
-# การใช้งาน Healthbot
-  
-  * ทำการ login เข้าสู่ระบบ  
-
-<img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/login.png?raw=true" height="200">
-
-***
-
-## เมนูหลักใน Heathbot ประกอบด้วย  
+# เมนูหลักใน Heathbot ประกอบด้วย  
 
   ### 1. Dashboard  
 
