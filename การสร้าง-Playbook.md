@@ -11,4 +11,19 @@
        Synopsis : playbook to send alert maessage into LINE chat  
        Description : playbook to send alert maessage into LINE chat  
        Rules : เลือก rule ที่เราจะใส่ในตัวอย่างนี้ เราจะใช้ rule ที่ชื่อ `enforce-interfaces-state`  
-  3. กด Save & Deploy
+  3. กด Save & Deploy  
+
+***
+
+### การเรียกใช้ Playbook  
+
+  1. ไปที่ Configuration เลือก Playbooks 
+  2. เลือก playbook ที่เราต้องการให้ทำงาน จาก List playbook 
+  3. บน tab `Action` เลือก `Apply`  
+     * Name of Playbook instance : ใส่ชือ instant ของ playbook ในตัวอย่างนี้ชื่อ alert  
+     * Rule : จะเอา device ตัวไหน หรือ device group ไหนที่จะได้ใช้ playbook ตัวนี้  
+     * Variable values for Group : จะระบุหรือไม่ระบุก็ได้
+  4. กด RUN INSTANT  
+
+
+***
