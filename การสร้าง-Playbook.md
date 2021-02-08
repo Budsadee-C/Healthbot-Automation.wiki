@@ -1,6 +1,4 @@
-## Playbook คืออะไร  
-
-### Playbook ประกอบไปด้วย  
+## Playbook ประกอบไปด้วย  
   * Rule  
   * Sensor  
   * Field  
