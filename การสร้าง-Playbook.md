@@ -1,8 +1,8 @@
 ## PlayBook คืออะไร  
 
   * เปรียบเสมือนคู่มือที่ใช้ในการทำงาน ซึ่งภายในคู่มือนั้นบรรจุไปด้วย rule ที่ใช้ในการทำงานหนึ่งๆ อยู่  
-  * เวลาจะนำเอา playbook มาใช้งานนั้น เราต้อง Apply playbook ก่อน เพื่อสร้าง instant ขึ้นมาทำงาน(run)  
-  * instant ของ playbook ที่ถูกสร้างขึ้นมาจะเรียกใช้ rule ที่อยู่ภายในของมัน  
+  * เวลาจะนำเอา playbook มาใช้งานนั้น เราต้อง Apply playbook ก่อน เพื่อสร้าง instant ขึ้นมาทำงาน และทำการ run instant นั้น  
+  * Instant ของ playbook ที่ถูกสร้างขึ้นมาจะเรียกใช้ rule ที่อยู่ภายในของมัน  
 
     <img src="https://www.juniper.net/documentation/images/s008000-s008999/s008061.png" height="300">  
 
