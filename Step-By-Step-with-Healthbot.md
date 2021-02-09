@@ -2,7 +2,7 @@
 <img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/example.png?raw=true" height="300">  
 
 ### Healthbot คืออะไร 
-  * เป็นเครื่องมือตัวหนึ่งที่ช่วยผู้ดูแลระบบในการทำ Network Automation จากระยะไกลได้  
+  * เป็นเครื่องมือตัวหนึ่งที่ช่วยผู้ดูแลระบบในการทำ Network Automation จากที่ไหนก็ได้ โดยผ่านหน้าจอ GUI ของ Healthbot  
   * โดยจะ track การทำงานของอุปกรณ์, ประสิทธิภาพการทำงานของอุปกรณ์ และทำการเก็บรวบรวมข้อมูลจากอุปกรณ์ network ในเครือข่ายไว้ด้วย    
   * Healthbot มีความสามารถในการ `ตรวจจับความผิดปกติ` ของระบบเครือข่าย อีกทั้งสามารถ `วินิจฉัย` ถึง `สาเหตุของปัญหา` ที่เกิดขึ้นในเครือข่าย 
   * รวมถึง Healthbot สามารถแก้ไขปัญหาเหล่านั้นได้แบบ real-time
@@ -13,19 +13,20 @@
 ***  
 
 ### Healthbot มีการทำงานอย่างไร  
-  * เริ่มแรกตัว Healthbot จะ track การทำงานของอุปกรณ์ในเครือข่ายทุกตัว 
-  * ทำการ Collect ข้อมูลของอุปกรณ์เครือข่ายเอาไว้ตามเราระบุไว้ใน Rule  
-  * เมื่อการทำงานของอุปกรณ์ในเครือข่ายเกิดความผิดปกติขึ้นมา จะทำการ Analyze ความผิดปกตินั้น ว่าตรงกับเงื่อนไขอะไรที่ได้ระบุเอาไว้  
-  * จะทำ Notify ความผิดปกติที่เกิดขึ้น
+  * เริ่มแรกตัว Healthbot จะติดตาม(track)การทำงานของอุปกรณ์ในเครือข่ายทุกตัว 
+  * ทำการรวบรวม(Collect)ข้อมูลของอุปกรณ์เครือข่ายเอาไว้ตามเราระบุไว้ใน Rule  
+  * เมื่อการทำงานของอุปกรณ์ในเครือข่ายเกิดความผิดปกติขึ้นมา จะทำการวิเคราะห์และประมวลผล(Analyze) ความผิดปกตินั้น ว่าตรงกับเงื่อนไขอะไรที่ได้ระบุเอาไว้  
+  * จะทำแจ้งเตือน (Notify) ความผิดปกติที่เกิดขึ้นไปยังหน้าจอ GUI ของ Healthbot และยังทำงานโดยอัตโนมัติตามโปรแกรมที่ผู้ใช้งานเขียนขึ้นมา (User Define Action)
 
   <img src="https://github.com/Budsadee-C/Healthbot-Automation/blob/master/image/healthbot.png?raw=true" height="400">
 
 ***  
 
-### ข้อดีของ Healthbot  
+### ทำไมต้องใช้ Healthbot และตัว Healthbot มีข้อดีอย่างไร  
 
+  * ในตัวของ Healthbot เองสามารถรับข้อมูลได้หลากหลาย อาทิ ในรูปแบบ telemetry, syslog, SNMP, OpenConfig เป็นต้น  
+  * สามารถติดตาม(monitor)การทำงานของอุปกรณ์เครือข่ายได้แบบ real-time  
   * Healthbot ช่วยให้ผู้ดูแลระบบสามารถเข้าไป Config อุปกรณ์ได้ทั้งแบบ Manual และ GUI 
-  * Healthbot สามารถ monitor อุปกรณ์เครือข่ายได้แบบ real-time  
   * ผู้ดูแลระบบสามารถเข้าใช้งานอุปกรณ์ network ที่อยู้่ในเครือข่ายได้ตลอดเวลา โดยผ่าน Healthbot  
 
 ***
@@ -35,7 +36,8 @@
   * [เมนูใน Healthbot](https://github.com/Budsadee-C/Healthbot-Automation/wiki/%E0%B9%80%E0%B8%A1%E0%B8%99%E0%B8%B9%E0%B9%83%E0%B8%99-Heathbot)  
   * [การเพิ่ม Device และ Device Group](https://github.com/Budsadee-C/Healthbot-Automation/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1-Device-%E0%B9%81%E0%B8%A5%E0%B8%B0-Device-Group)  
   * [การสร้าง-Rule](https://github.com/Budsadee-C/Healthbot-Automation/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-Rule)  
-  * [การสร้าง Playbook](https://github.com/Budsadee-C/Healthbot-Automation/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-Playbook)
+  * [การสร้าง Playbook](https://github.com/Budsadee-C/Healthbot-Automation/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-Playbook)  
+  * ตัวอย่างการทำ Close-loop Automation
 
 
 ***
